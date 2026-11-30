@@ -34,7 +34,7 @@ Total: **12,189** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,000 · **Forks**: 39 · **Open issues**: 27 · **Contributors**: 7
+- **Stars**: 1,001 · **Forks**: 39 · **Open issues**: 27 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **12,189** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-09-30 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-08-31 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-02 | 4 | 2 | 0 | 3 | 1 | 15 |
-| 360d | 2025-12-04 | 8 | 3 | 0 | 3 | 4 | 27 |
-| last720d | 2024-12-09 | 14 | 5 | 0 | 12 | 4 | 66 |
+| 30d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-01 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-01 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-03 | 4 | 2 | 0 | 3 | 1 | 15 |
+| 360d | 2025-12-05 | 8 | 3 | 0 | 3 | 4 | 27 |
+| last720d | 2024-12-10 | 14 | 5 | 0 | 12 | 4 | 66 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for godap lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:32:02Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:39:45Z._
