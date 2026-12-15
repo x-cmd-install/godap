@@ -180,19 +180,6 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
-- repo: aur
-  srcname: godap-bin
-  binname: godap-bin
-  visiblename: godap-bin
-  version: v2.12.2
-  origversion: v2.12.2-1
-  status: outdated
-  summary: A complete TUI for LDAP.
-  maintainers:
-    - killab33z@aur
-    - macmod@aur
-  licenses:
-    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: godap
@@ -271,6 +258,71 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: godap
+  binname: godap
+  visiblename: godap
+  version: 2.12.2
+  origversion: 2.12.2-r1
+  status: newest
+  summary: A complete TUI for LDAP
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: godap
+  binname: godap-bash-completion
+  visiblename: godap-bash-completion
+  version: 2.12.2
+  origversion: 2.12.2-r1
+  status: newest
+  summary: Bash completions for godap
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: godap
+  binname: godap-doc
+  visiblename: godap-doc
+  version: 2.12.2
+  origversion: 2.12.2-r1
+  status: newest
+  summary: A complete TUI for LDAP (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: godap
+  binname: godap-fish-completion
+  visiblename: godap-fish-completion
+  version: 2.12.2
+  origversion: 2.12.2-r1
+  status: newest
+  summary: Fish completions for godap
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: godap
+  binname: godap-zsh-completion
+  visiblename: godap-zsh-completion
+  version: 2.12.2
+  origversion: 2.12.2-r1
+  status: newest
+  summary: Zsh completions for godap
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: godap
@@ -334,6 +386,19 @@
   summary: Zsh completions for godap
   maintainers:
     - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: aur
+  srcname: godap-bin
+  binname: godap-bin
+  visiblename: godap-bin
+  version: v2.12.2
+  origversion: v2.12.2-1
+  status: outdated
+  summary: A complete TUI for LDAP.
+  maintainers:
+    - killab33z@aur
+    - macmod@aur
   licenses:
     - MIT
 - repo: homebrew
