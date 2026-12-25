@@ -34,7 +34,7 @@ Total: **12,189** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,005 · **Forks**: 39 · **Open issues**: 27 · **Contributors**: 7
+- **Stars**: 1,004 · **Forks**: 39 · **Open issues**: 27 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **12,189** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-25 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-27 | 4 | 2 | 0 | 0 | 0 | 15 |
-| 360d | 2025-12-29 | 8 | 3 | 0 | 3 | 4 | 26 |
-| last720d | 2025-01-03 | 12 | 5 | 0 | 12 | 4 | 60 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-26 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-28 | 4 | 2 | 0 | 0 | 0 | 15 |
+| 360d | 2025-12-30 | 8 | 3 | 0 | 3 | 4 | 26 |
+| last720d | 2025-01-04 | 12 | 5 | 0 | 12 | 4 | 60 |
 
 ## Release assets
 
@@ -70,15 +70,6 @@ Total: **12,189** lines of code across **36** files in the top 5 languages.
 | [godap-v2.12.2-windows-amd64.zip](https://github.com/Macmod/godap/releases/download/v2.12.2/godap-v2.12.2-windows-amd64.zip) | 9.9 MiB | `native/win/x64` |
 | [godap-v2.12.2-windows-amd64.zip.md5](https://github.com/Macmod/godap/releases/download/v2.12.2/godap-v2.12.2-windows-amd64.zip.md5) | 33 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/godap). **11** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.12.2` | ✅ latest |
-| Alpine edge | `2.12.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for godap lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `godap` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +79,4 @@ Install metadata for godap lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:42Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:58:10Z._
