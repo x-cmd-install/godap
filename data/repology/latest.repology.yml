@@ -141,6 +141,19 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: vaur
+  srcname: godap-bin
+  binname: godap-bin
+  visiblename: godap-bin
+  version: v2.12.2
+  origversion: v2.12.2-1
+  status: outdated
+  summary: A complete TUI for LDAP.
+  maintainers:
+    - killab33z@aur
+    - macmod@aur
+  licenses:
+    - MIT
 - repo: alpine_3_23
   subrepo: community
   srcname: godap
@@ -415,16 +428,3 @@
   origversion: null
   status: rolling
   summary: Complete TUI (terminal user interface) for LDAP
-- repo: vaur
-  srcname: godap-bin
-  binname: godap-bin
-  visiblename: godap-bin
-  version: v2.12.2
-  origversion: v2.12.2-1
-  status: outdated
-  summary: A complete TUI for LDAP.
-  maintainers:
-    - killab33z@aur
-    - macmod@aur
-  licenses:
-    - MIT
